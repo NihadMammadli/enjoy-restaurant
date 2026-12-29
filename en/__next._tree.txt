@@ -1,0 +1,9 @@
+:HL["/enjoy-restaurant/_next/static/chunks/29pto154i912s.css","style"]
+:HL["/enjoy-restaurant/_next/static/chunks/2b8ywiccv4b9y.css","style"]
+:HL["/enjoy-restaurant/_next/static/media/8f11631c555769d1-s.p.0a3rorp6vc4xe.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/enjoy-restaurant/_next/static/media/90feba1bec05d655-s.p.26ai1ck_6_12b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/enjoy-restaurant/img/feu-900.webp","image",{"imageSrcSet":"/enjoy-restaurant/img/feu-480.webp 480w, /enjoy-restaurant/img/feu-900.webp 900w","imageSizes":"(max-width: 860px) 100vw, 60vw","fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"en","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
+0:{"b":"cm16TMlyPoXgh-HUSoUo6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
